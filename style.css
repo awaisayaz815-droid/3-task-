@@ -1,0 +1,100 @@
+body{
+    margin:0;
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+
+header{
+    background:black;
+    color:white;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+
+.hero{
+    position:relative;
+    text-align:center;
+}
+
+.hero-img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    color:white;
+    background:rgba(0,0,0,0.25); 
+    padding:20px;
+    border-radius:5px;
+    width: 70%;
+}
+
+
+.gallery{
+    padding:20px;
+    text-align:center;
+}
+
+.images{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.images img{
+    width:80px;
+    height:100px;
+    object-fit:cover;
+    margin:10px;
+    border-radius:5px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.3);
+}
+
+
+section{
+    padding:20px;
+}
+
+
+form input, form textarea{
+    width:250px;
+    margin:5px;
+}
+
+
+.whatsapp-btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+.whatsapp-btn:hover{
+    background:#128C7E;
+}
+.prooprietor{
+    display:flex;
+    align-items:center;
+    margin-top:20px;
+}
+.proprietor-info{
+     margin-top: 9%;
+}
